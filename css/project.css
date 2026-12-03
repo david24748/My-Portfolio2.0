@@ -672,3 +672,127 @@ button.next {
 .contact-info a:hover {
   text-decoration: underline;
 }
+/* ── Round 2: web project cards ── */
+.projects-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+@media (min-width: 800px) {
+  .projects-container { grid-template-columns: 1fr 1fr; }
+}
+.project {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  transform: none;
+}
+/* the screenshot sits in a browser-style frame that shows the page's real path */
+.project-shot {
+  display: block;
+  background: #2b2b2b;
+  border-bottom: 3px solid #ff5722;
+}
+.project-url {
+  display: block;
+  padding: 7px 14px;
+  font-size: 0.8em;
+  color: #cfcfcf;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.project-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+}
+.project-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 22px 24px 26px;
+}
+.project-body h3 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-size: 1.5em;
+  margin-bottom: 8px;
+}
+.project-body p {
+  color: #555;
+  line-height: 1.55;
+  margin-bottom: 14px;
+}
+.project-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+.project-tags li {
+  font-size: 0.8em;
+  padding: 3px 10px;
+  border: 1px solid #d6d6d6;
+  border-radius: 999px;
+  color: #444;
+}
+.project-link {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 9px 18px;
+  background: #ff5722;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.project-link:hover { background: #e64a19; }
+.project-link:focus-visible,
+.nav a:focus-visible {
+  outline: 3px solid #2c5364;
+  outline-offset: 3px;
+}
+
+/* ── Round 2: skills ── */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0;
+  border-top: 2px solid #333;
+}
+.skill-group {
+  padding: 22px 20px 26px;
+  border-bottom: 1px solid #d6d6d6;
+}
+.skill-group h3 {
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400;
+  font-size: 1.3em;
+  color: #ff5722;
+  margin-bottom: 12px;
+}
+.skill-group ul {
+  list-style: none;
+  line-height: 1.9;
+  color: #333;
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+  .header-content { opacity: 1; }
+}
+
+/* ── Round 2: menu fits on phones ── */
+@media (max-width: 600px) {
+  .nav { padding: 8px 0; }
+  .nav ul { flex-wrap: wrap; justify-content: center; }
+  .nav ul li { margin: 4px 10px; }
+  .nav ul li a { font-size: 14px; }
+}
