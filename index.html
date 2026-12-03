@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link href="https://fonts.googleapis.com/css2?family=Forum&family=Oswald&family=Pinyon+Script&family=Zen+Antique+Soft&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Forum&family=Montserrat:wght@400;600&family=Oswald&family=Pinyon+Script&family=Zen+Antique+Soft&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css//project.css">
     <title>My Portfolio</title>
     <script src="https://unpkg.com/scrollreveal"></script> 
@@ -41,6 +41,7 @@
       <li><a href="#header">Main</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#about">About me</a></li>
+      <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -56,58 +57,94 @@
 
       <!-- Sección Proyectos -->
       <section id="projects">
-        <h2 class="section-title">Projects</h2>
+        <h2 class="section-title">Web projects</h2>
         <div class="projects-container">
-          <div class="project">
-            <h2>Colombia Chamber</h2>
-            <p>At the heart of my first project is a dynamic website that aims to attract international tourists to Colombia. 
-              The site will be a one-stop resource, providing essential information on where to stay, what to see, and how to experience Colombia in ways that align with any budget. <a href="Chamber/index.html"> Click here to see the project</a></p>
-          </div>
-          <div class="project">
-            <h2>Design Rules</h2>
-            <p>I built a page that showcases design rules and illustrates how top companies, including Microsoft and Apple, apply these principles to engage and attract customers. <a href="lesson2/design_principles.html"> Click here to see the project</a></p>
-          </div>
-          <div class="project">
-            <h2>Interactive List Creation</h2>
-            <p>In today's digital landscape, effective data management is key. In this project, I developed 
-              an intuitive interface using Visual Studio, enabling users to effortlessly add and remove items 
-              on a webpage. This versatile component can be seamlessly integrated into any website, whether
-               serving as a shopping cart, a wish list, or simply a space for quick notes. <a href="DOM-manipulation/bom.html"> Click here to see the project</a></p>
-          </div>
-          <div class="project">
-            <h2>Progressive Loading of Images</h2>
-            <p>Optimizing the loading speed of website images is crucial for a seamless user experience. 
-              In this project, I implemented a progressive loading strategy for five images, each configured 
-              with specific parameters. This approach ensures that as users access the page, they are presented
-               with fully rendered visuals instead of blank placeholders—enhancing both the perceived performance 
-               and overall impression of the site. <a href="lesson 7/lazyload.html"> Click here to see the project</a></p>
-          </div>
-          <div class="project">
-            <h2>Data Tables</h2>
-            <p>Data tables serve as an effective means of presenting organized information, enabling users 
-              to easily visualize how data structures or budgetary allocations vary based on specific parameters. 
-              In this project, I developed an interactive data table using Visual Studio, HTML, and CSS, 
-              empowering users to explore the information and draw their own conclusions. <a href="lesson 8/tablebuild.html"> Click here to see the project</a></p>
-          </div>
-          <div class="project">
-            <h2>Using APIs in Websites</h2>
-            <p>APIs are essential tools in modern web development, providing users with dynamic, real-time 
-              data that enhances their online experience. In this project, I integrated a third-party API 
-              to deliver current weather information. The data is presented through a streamlined information 
-              box, allowing users to quickly access and benefit from up-to-date weather updates. <a href="APIweather/weather-api.html"> Click here to see the project</a></p>
-          </div>
-          <div class="project">
-            <h2>Temple Chamber Project</h2>
-            <p>The Temple Chamber Project is designed to promote a hotel chain located near the temples of The Church 
-              of Jesus Christ of Latter-day Saints. The website features several interactive elements, enabling users to 
-              submit their contact information directly to the hotel representatives and explore the diverse services 
-              offered by the chain. With a strong focus on user engagement and a commitment to maintaining sound design 
-              principles, I incorporated a voting section that allows visitors to “like” the temple that resonates with 
-              them the most. This interactive component not only personalizes the experience but also enhances overall user engagement. <a href="Hotel-project/index.html"> Click here to see the project</a></p>
+          <article class="project">
+            <a class="project-shot" href="Chamber/index.html" tabindex="-1" aria-hidden="true">
+              <span class="project-url">Chamber/index.html</span>
+              <img src="images/thumbs/chamber.jpg" alt="" loading="lazy" width="800" height="500">
+            </a>
+            <div class="project-body">
+              <h3>Colombia Chamber</h3>
+              <p>A tourism site that invites international visitors to Colombia: where to stay, what to see and how to experience the country on any budget.</p>
+              <ul class="project-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Weather API</li></ul>
+              <a class="project-link" href="Chamber/index.html">Open Colombia Chamber</a>
             </div>
-            <!-- Aquí puedes agregar más bloques de proyecto si lo deseas -->
-          </div>
-        </section>
+          </article>
+          <article class="project">
+            <a class="project-shot" href="lesson2/design_principles.html" tabindex="-1" aria-hidden="true">
+              <span class="project-url">lesson2/design_principles.html</span>
+              <img src="images/thumbs/design.jpg" alt="" loading="lazy" width="800" height="500">
+            </a>
+            <div class="project-body">
+              <h3>Design Rules</h3>
+              <p>A page that explains core design rules and shows how companies like Microsoft and Apple use them to engage customers.</p>
+              <ul class="project-tags"><li>HTML</li><li>CSS</li><li>Design principles</li></ul>
+              <a class="project-link" href="lesson2/design_principles.html">Open Design Rules</a>
+            </div>
+          </article>
+          <article class="project">
+            <a class="project-shot" href="DOM-manipulation/bom.html" tabindex="-1" aria-hidden="true">
+              <span class="project-url">DOM-manipulation/bom.html</span>
+              <img src="images/thumbs/list.jpg" alt="" loading="lazy" width="800" height="500">
+            </a>
+            <div class="project-body">
+              <h3>Interactive List Creation</h3>
+              <p>A reusable component that lets people add and remove items on a page. It works as a shopping cart, a wish list or a quick notes area.</p>
+              <ul class="project-tags"><li>JavaScript</li><li>DOM</li></ul>
+              <a class="project-link" href="DOM-manipulation/bom.html">Open Interactive List Creation</a>
+            </div>
+          </article>
+          <article class="project">
+            <a class="project-shot" href="lesson 7/lazyload.html" tabindex="-1" aria-hidden="true">
+              <span class="project-url">lesson 7/lazyload.html</span>
+              <img src="images/thumbs/lazy.jpg" alt="" loading="lazy" width="800" height="500">
+            </a>
+            <div class="project-body">
+              <h3>Progressive Loading of Images</h3>
+              <p>Images load progressively as you scroll, so visitors see finished pictures instead of blank boxes and the page feels faster.</p>
+              <ul class="project-tags"><li>JavaScript</li><li>Lazy loading</li><li>Performance</li></ul>
+              <a class="project-link" href="lesson 7/lazyload.html">Open Progressive Loading of Images</a>
+            </div>
+          </article>
+          <article class="project">
+            <a class="project-shot" href="lesson 8/tablebuild.html" tabindex="-1" aria-hidden="true">
+              <span class="project-url">lesson 8/tablebuild.html</span>
+              <img src="images/thumbs/tables.jpg" alt="" loading="lazy" width="800" height="500">
+            </a>
+            <div class="project-body">
+              <h3>Data Tables</h3>
+              <p>An interactive table that organizes sales data so people can compare periods and goals at a glance and draw their own conclusions.</p>
+              <ul class="project-tags"><li>HTML</li><li>CSS</li></ul>
+              <a class="project-link" href="lesson 8/tablebuild.html">Open Data Tables</a>
+            </div>
+          </article>
+          <article class="project">
+            <a class="project-shot" href="APIweather/weather-api.html" tabindex="-1" aria-hidden="true">
+              <span class="project-url">APIweather/weather-api.html</span>
+              <img src="images/thumbs/weather.jpg" alt="" loading="lazy" width="800" height="500">
+            </a>
+            <div class="project-body">
+              <h3>Using APIs in Websites</h3>
+              <p>Live weather from a third-party API, shown in a compact box with the current temperature and conditions.</p>
+              <ul class="project-tags"><li>JavaScript</li><li>OpenWeatherMap API</li></ul>
+              <a class="project-link" href="APIweather/weather-api.html">Open Using APIs in Websites</a>
+            </div>
+          </article>
+          <article class="project">
+            <a class="project-shot" href="Hotel-project/index.html" tabindex="-1" aria-hidden="true">
+              <span class="project-url">Hotel-project/index.html</span>
+              <img src="images/thumbs/hotel.jpg" alt="" loading="lazy" width="800" height="500">
+            </a>
+            <div class="project-body">
+              <h3>Temple Chamber Project</h3>
+              <p>A site for a hotel chain near temples of The Church of Jesus Christ of Latter-day Saints. Visitors can send their contact details, explore services and vote for their favorite temple.</p>
+              <ul class="project-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Forms</li></ul>
+              <a class="project-link" href="Hotel-project/index.html">Open Temple Chamber Project</a>
+            </div>
+          </article>
+        </div>
+      </section>
         
           <!-- Sección de Videos de Proyectos -->
           <section id="video-projects">
@@ -573,6 +610,29 @@
                   showcasing the evolution of my work and expertise.
                 </p>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Sección Skills -->
+        <section id="skills">
+          <h2 class="section-title">Skills and tools</h2>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h3>Web development</h3>
+              <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>APIs</li><li>Responsive design</li><li>Visual Studio Code</li></ul>
+            </div>
+            <div class="skill-group">
+              <h3>Graphic design</h3>
+              <ul><li>Photoshop</li><li>Illustrator</li><li>Procreate</li><li>Typography</li><li>Logo design</li></ul>
+            </div>
+            <div class="skill-group">
+              <h3>Animation and 3D</h3>
+              <ul><li>Blender</li><li>Moho</li><li>After Effects</li><li>Stop motion</li></ul>
+            </div>
+            <div class="skill-group">
+              <h3>Video and sound</h3>
+              <ul><li>Premiere Pro</li><li>Foley and sound design</li><li>Editing</li><li>Storytelling</li></ul>
             </div>
           </div>
         </section>
