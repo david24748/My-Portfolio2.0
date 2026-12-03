@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project | Juan D. Estrada</title>
+  <meta name="description" content="A project from the portfolio of Juan D. Estrada, multimedia designer and web developer.">
+  <link rel="icon" href="images/milogo.JPG">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="images/milogo.JPG" alt=""><span class="brand-name">Juan D. Estrada</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="strip" id="media-strip" tabindex="0" aria-label="Project images and videos, scroll sideways"></div>
+
+    <div class="grid project-info">
+      <div class="col-left">
+        <p class="muted" id="p-made"></p>
+        <div class="strip-controls">
+          <button type="button" id="media-prev" aria-label="Scroll images left">&#8592;</button>
+          <button type="button" id="media-next" aria-label="Scroll images right">&#8594;</button>
+        </div>
+        <a class="text-link" href="index.html#work">All work</a>
+      </div>
+      <div class="col-right">
+        <h1 id="p-title"></h1>
+        <p class="subtitle" id="p-sub"></p>
+        <div class="text" id="p-text"></div>
+        <a class="button" id="p-link" href="#"></a>
+        <div class="meta" id="p-meta"></div>
+      </div>
+      <div class="col-left">
+        <a class="prev-link" id="p-prev" href="#"></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; <span id="year"></span> Juan D. Estrada</span>
+    <span>Utah, USA</span>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
