@@ -48,9 +48,10 @@ function renderHome() {
   const list = document.getElementById("work-list");
   const drawList = (cat) => {
     list.innerHTML = PROJECTS.filter((p) => cat === "All" || p.category === cat).map((p) => `
-      <li><a href="${projectUrl(p)}">
-        <img src="${esc(p.cover.img)}" alt="" loading="lazy" style="object-position:${esc(p.cover.pos || "center")}">
-        <span>${esc(p.title)}</span><span class="sub">${esc(p.subtitle)}</span><span class="cat">${esc(p.category)}</span>
+      <li><a class="work-card" href="${projectUrl(p)}">
+        <div class="work-thumb"><img src="${esc(p.cover.img)}" alt="" loading="lazy" style="object-position:${esc(p.cover.pos || "center")}"></div>
+        <div class="work-cap"><span>${esc(p.title)}</span><span class="muted">${esc(p.category)}</span></div>
+        <p class="muted">${esc(p.subtitle)}</p>
       </a></li>`).join("");
   };
   const filters = document.getElementById("filters");
@@ -84,17 +85,22 @@ function renderProject() {
     </a>`;
   wireStrip(strip, document.getElementById("media-prev"), document.getElementById("media-next"));
 
-  document.getElementById("p-made").textContent = p.made;
   document.getElementById("p-title").textContent = p.title;
   document.getElementById("p-sub").textContent = p.subtitle;
+  document.getElementById("p-details").innerHTML = [
+    ["Category", p.category],
+    ["Tools", p.tools.join(", ")],
+    ["Notes", p.made]
+  ].map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("");
   document.getElementById("p-text").innerHTML = p.text.map((t) => `<p>${esc(t)}</p>`).join("");
-  document.getElementById("p-meta").innerHTML =
-    `<div>${esc(p.category)}</div><div>${esc(p.tools.join(", "))}</div>`;
   const link = document.getElementById("p-link");
   if (p.link) { link.href = p.link.href; link.textContent = p.link.label; } else { link.remove(); }
   const prevLink = document.getElementById("p-prev");
   prevLink.href = projectUrl(prev);
-  prevLink.innerHTML = `${esc(prev.title)}<span>Previous project</span>`;
+  prevLink.innerHTML = `<span>Previous</span>${esc(prev.title)}`;
+  const nextLink = document.getElementById("p-next");
+  nextLink.href = projectUrl(next);
+  nextLink.innerHTML = `<span>Next</span>${esc(next.title)}`;
 }
 
 document.addEventListener("DOMContentLoaded", () => {

@@ -27,25 +27,26 @@
     <div class="strip" id="media-strip" tabindex="0" aria-label="Project images and videos, scroll sideways"></div>
 
     <div class="grid project-info">
-      <div class="col-left">
-        <p class="muted" id="p-made"></p>
+      <div class="p-head">
+        <h1 id="p-title"></h1>
+        <p class="subtitle" id="p-sub"></p>
+        <dl class="details" id="p-details"></dl>
         <div class="strip-controls">
           <button type="button" id="media-prev" aria-label="Scroll images left">&#8592;</button>
           <button type="button" id="media-next" aria-label="Scroll images right">&#8594;</button>
         </div>
-        <a class="text-link" href="index.html#work">All work</a>
       </div>
-      <div class="col-right">
-        <h1 id="p-title"></h1>
-        <p class="subtitle" id="p-sub"></p>
+      <div class="p-body">
         <div class="text" id="p-text"></div>
         <a class="button" id="p-link" href="#"></a>
-        <div class="meta" id="p-meta"></div>
-      </div>
-      <div class="col-left">
-        <a class="prev-link" id="p-prev" href="#"></a>
       </div>
     </div>
+
+    <nav class="grid pager" aria-label="More projects">
+      <a class="pager-prev" id="p-prev" href="#"></a>
+      <a class="pager-all text-link" href="index.html#work">All work</a>
+      <a class="pager-next" id="p-next" href="#"></a>
+    </nav>
   </main>
 
   <footer class="site-footer">
